@@ -34,6 +34,7 @@ class PreviewController extends Controller
             "links" => $user->links->where('is_enabled', '=', true)->values(),
             "socials" => $user->socials
         ];
-        return response()->json(array_merge($user->toArray(), $data));
+        // Anyone can call this, so send only what the public page shows: never the email or account fields.
+        return response()->json(array_merge($user->only('username'), $data));
     }
 }

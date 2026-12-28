@@ -43,7 +43,10 @@ type AccessTokenAuth = {
     access_token: string;
 };
 
-const API_URL = process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:8000";
+const API_URL =
+    process.env.BACKEND_INTERNAL_URL ||
+    process.env.NEXT_PUBLIC_BACKEND_URL ||
+    "http://localhost:8000";
 
 export const authOptions: NextAuthOptions = {
     pages: {

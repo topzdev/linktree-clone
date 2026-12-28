@@ -20,7 +20,15 @@ return Application::configure(basePath: dirname(__DIR__))
             'verified' => \App\Http\Middleware\EnsureEmailIsVerified::class,
         ]);
 
-        //
+        // NextAuth posts to these routes from the frontend server, without a CSRF cookie.
+        $middleware->validateCsrfTokens(except: [
+            'register',
+            'login',
+            'oauth',
+            'forgot-password',
+            'reset-password',
+            'api/logout',
+        ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
         //

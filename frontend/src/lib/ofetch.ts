@@ -1,6 +1,7 @@
 import { FetchOptions, FetchRequest, MappedResponseType, ofetch } from "ofetch";
 import { signOut } from "next-auth/react";
 import { loginRoute } from "@/middleware";
+import { getApiBaseUrl } from "@/lib/api-base-url";
 
 export type FetchError = Error & {
     data: {
@@ -10,7 +11,7 @@ export type FetchError = Error & {
 };
 
 const instance = ofetch.create({
-    baseURL: process.env.NEXT_PUBLIC_API_URL,
+    baseURL: getApiBaseUrl(),
     async onResponseError({ response, error }) {
         console.log("Error", error, response);
 

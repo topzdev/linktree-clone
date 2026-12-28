@@ -1,8 +1,9 @@
 import ky from 'ky';
+import { getApiBaseUrl } from "@/lib/api-base-url";
 
 
 const instance = ky.create({
-    prefixUrl: process.env.NEXT_PUBLIC_API_URL,
+    prefixUrl: getApiBaseUrl(),
     headers: {
         'Content-Type': 'application/json',
         'Accept': 'application/json',
