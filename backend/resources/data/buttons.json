@@ -1,0 +1,62 @@
+[
+    {
+        "key": "fill",
+        "title": "Fill",
+        "group_id": 1
+    },
+    {
+        "key": "fillrounded",
+        "title": "Fill Rounded",
+        "group_id": 1
+    },
+    {
+        "key": "fillcircular",
+        "title": "Fill Circular",
+        "group_id": 1
+    },
+    {
+        "key": "outline",
+        "title": "Outline",
+        "group_id": 2
+    },
+    {
+        "key": "outlinerounded",
+        "title": "Outline Rounded",
+        "group_id": 2
+    },
+    {
+        "key": "outlinecircular",
+        "title": "Outline Circular",
+        "group_id": 2
+    },
+    {
+        "key": "softshadow",
+        "title": "Soft shadow",
+        "group_id": 3
+    },
+    {
+        "key": "softshadowrounded",
+        "title": "Soft shadow Rounded",
+        "group_id": 3
+    },
+    {
+        "key": "softshadowcircular",
+        "title": "Soft shadow Circular",
+        "group_id": 3
+    },
+    {
+        "key": "hardshadow",
+        "title": "Hardshadow",
+        "group_id": 4
+    },
+    {
+        "key": "hardshadowrounded",
+        "title": "Hard shadow Rounded",
+        "group_id": 4
+    },
+    {
+        "key": "hardshadowcircular",
+        "title": "Hard shadow Circular",
+        "group_id": 4
+    }
+]
